@@ -1,0 +1,3 @@
+Tue Apr  7 20:01:55     2026 - wsl --status
+Tue Apr  7 20:01:55     2026 - wsl -l -v
+Tue Apr  7 20:01:55     2026 - wsl --version

@@ -1,0 +1,8 @@
+=== Windows Environment Information ===
+Windows Version: $(powershell -NoProfile -Command "(Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion').ProductName")
+Windows Build: $(powershell -NoProfile -Command "(Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion').CurrentBuild")
+Windows Edition: $(powershell -NoProfile -Command "(Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion').EditionID")
+Architecture: $(powershell -NoProfile -Command "(Get-CimInstance Win32_OperatingSystem).OSArchitecture")
+Hostname: $(hostname)
+Current User: $USER
+PowerShell Version: $(powershell -NoProfile -Command "$PSVersionTable.PSVersion.ToString()")
